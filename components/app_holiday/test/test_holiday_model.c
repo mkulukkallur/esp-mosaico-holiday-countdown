@@ -162,7 +162,7 @@ static void test_theme_greeting(void)
         {"Independence Day", "Happy Independence Day!", HC_THEME_FIREWORKS},
         {"Republic Day", "Happy Republic Day!", HC_THEME_FIREWORKS},
         {"Thanksgiving Day", "Happy Thanksgiving Day!", HC_THEME_LEAVES},
-        {"Diwali/Deepavali", "Happy Diwali/Deepavali!", HC_THEME_LAMPS},
+        {"Diwali/Deepavali", "Happy Diwali!", HC_THEME_LAMPS},
         {"Holi", "Happy Holi!", HC_THEME_COLORS},
         {"Eid al-Fitr", "Eid Mubarak!", HC_THEME_CRESCENT},
         {"Ramzan Id", "Eid Mubarak!", HC_THEME_CRESCENT},

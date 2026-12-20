@@ -410,6 +410,11 @@ void hc_greeting(const char *name, char *out, size_t out_len)
     char first[HC_NAME_MAX];
     const char *amp = strstr(name, " & ");
     copy_name(first, name, amp ? (size_t)(amp - name) : strlen(name));
+    /* Alternative names ("Diwali/Deepavali"): greet with the first. */
+    char *slash = strchr(first, '/');
+    if (slash && slash > first) {
+        *slash = '\0';
+    }
 
     if (contains_any(first, k_lunar) && contains_ci(first, "new year")) {
         snprintf(out, out_len, "Happy Lunar New Year!");
