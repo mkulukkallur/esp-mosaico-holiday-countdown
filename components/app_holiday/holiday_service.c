@@ -141,7 +141,7 @@ static void make_place(hc_location_t *l)
 {
     char place[sizeof(l->place)];
     if (l->region_name[0]) {
-        snprintf(place, sizeof(place), "%.48s, %s", l->region_name, l->country);
+        strlcpy(place, l->region_name, sizeof(place));
     } else {
         strlcpy(place, l->region_code[0] ? l->region_code : l->country, sizeof(place));
     }

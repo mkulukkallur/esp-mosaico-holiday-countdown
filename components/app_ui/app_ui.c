@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 /* Countdown screen. Layout (480 x 480, round corners):
- *   place                      "New Jersey, US"
+ *   place                      "New Jersey"
  *   holiday name               "Christmas Day"
  *   date                       "Friday, December 25"
  *   big number + unit          "6"  DAYS

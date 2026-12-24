@@ -2,14 +2,13 @@
 
 An ESP-Mosaico app that counts down to the next public holiday where you are.
 
-- **Finds your region** from the internet address: country, state/province
-  and timezone.
-- **Next public holiday** for that country and state, from
-  [Nager.Date](https://date.nager.at) (about 120 countries, with state-level
-  holidays) or, where Nager.Date has no data (India, the Gulf states,
-  Malaysia, Taiwan, Thailand and others), the country's Google public-holiday
-  calendar. Weekends are not counted as holidays; a holiday that falls on a
-  weekend is still shown.
+- **Finds your region** from the internet address: country or region,
+  state/province and timezone.
+- **Next public holiday** where you are, from
+  [Nager.Date](https://date.nager.at) (about 120 countries and regions, with
+  state-level holidays) or, for countries and regions it does not cover, a
+  Google public-holiday calendar. Weekends are not counted as holidays; a
+  holiday that falls on a weekend is still shown.
 - **Big countdown**: days, with hours and minutes underneath; under 24 hours
   just the hours; in the last hour the minutes.
 - **On the day** a greeting ("Merry Christmas!", "Happy Diwali!",
@@ -25,7 +24,8 @@ An ESP-Mosaico app that counts down to the next public holiday where you are.
 - **Tap** to look at the following holidays (back to the next one after 20 s).
 - **Long press** to preview the holiday-day greeting for 10 s.
 - Wrong region (VPN, travel)? In Vibe Mode > Settings > Shared information set
-  `holiday_country` to a country code (`IN`) or country-state code (`US-CA`).
+  `holiday_country` to a country or region code (`IN`), with a state if needed
+  (`US-CA`).
 
 Wi-Fi comes from the shared Vibe Mode settings.
 

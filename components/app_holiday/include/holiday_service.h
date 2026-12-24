@@ -7,7 +7,7 @@
  *   2. the internet address (ipapi.co, then ipinfo.io as a fallback).
  * The timezone always comes from the internet address (it decides when
  * midnight is); without it the clock stays on UTC.
- * Holidays: Nager.Date for this year and next, or the country's Google
+ * Holidays: Nager.Date for this year and next, or a Google
  * public-holiday calendar where Nager.Date has no data. Refreshed every
  * 12 hours. Callbacks run in the service task. */
 #pragma once
@@ -33,7 +33,7 @@ typedef struct {
     char country[3];      /* "US" */
     char region_code[12]; /* ISO 3166-2, "US-NJ", or "" */
     char region_name[48]; /* "New Jersey", or "" */
-    char place[64];       /* for display: "New Jersey, US" */
+    char place[64];       /* for display: "New Jersey" */
     char tz_posix[72];    /* POSIX TZ rule, or "" if unknown */
 } hc_location_t;
 

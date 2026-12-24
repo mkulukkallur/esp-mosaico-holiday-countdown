@@ -27,7 +27,7 @@ FONTS = ROOT / "components" / "app_ui" / "fonts"
 TEXTS = {
     "en": ("Holiday Countdown",
            "Days, hours and minutes to the next public holiday where you are, found "
-           "automatically for any country and state. A small animation for each holiday "
+           "automatically in any country or region. A small animation for each holiday "
            "and a greeting on the day. Tap for later holidays."),
     "zh-CN": ("节日倒计时",
               "自动识别所在国家和地区，显示距离下一个公共假日的天数、小时和分钟。"
@@ -97,7 +97,7 @@ def screen_countdown():
     img = Image.new("RGB", (480, 480), SNOW_BG)
     snow(img)
     d = ImageDraw.Draw(img)
-    centered(d, 34, "New Jersey, US", font(21, False), MUTED)
+    centered(d, 34, "New Jersey", font(21, False), MUTED)
     y = 92
     y = centered(d, y, "N E X T   H O L I D A Y", font(21, False), SNOW_ACCENT) + 12
     y = centered(d, y, "Christmas Day", font(34), TEXT) + 10
@@ -112,7 +112,7 @@ def screen_today():
     img = Image.new("RGB", (480, 480), LAMP_BG)
     lamps(img)
     d = ImageDraw.Draw(img)
-    centered(d, 34, "Maharashtra, IN", font(21, False), MUTED)
+    centered(d, 34, "Maharashtra", font(21, False), MUTED)
     y = 150
     y = centered(d, y, "T O D A Y", font(21, False), LAMP_ACCENT) + 18
     y = centered(d, y, "Happy Diwali!", font(46), TEXT) + 18

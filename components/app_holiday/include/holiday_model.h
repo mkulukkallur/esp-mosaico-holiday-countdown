@@ -3,7 +3,7 @@
  *
  * Holidays come from one of two sources:
  *   - Nager.Date JSON (date.nager.at), with per-state/province entries;
- *   - a Google public-holiday calendar (iCalendar), for countries Nager.Date
+ *   - a Google public-holiday calendar (iCalendar), for countries and regions Nager.Date
  *     does not cover. Only events marked "Public holiday" are kept.
  * Weekends are never holidays here; a holiday that falls on a weekend is
  * still counted down to. */
@@ -65,7 +65,7 @@ void hc_normalize(hc_list_t *list);
 /* Index of the first holiday on or after the date, or -1. */
 int hc_next(const hc_list_t *list, int year, int month, int day);
 
-/* Google holiday-calendar id for a country ("en.indian"), or NULL. */
+/* Google holiday-calendar id for a country or region code ("en.indian"), or NULL. */
 const char *hc_google_calendar(const char *country);
 
 hc_theme_t hc_theme_for(const char *name);
